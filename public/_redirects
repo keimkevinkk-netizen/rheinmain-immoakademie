@@ -1,0 +1,3 @@
+/api/ai/coach /.netlify/functions/ai-coach 200
+/api/sync/* /.netlify/functions/sync-entity/:splat 200
+/* /index.html 200

@@ -1,0 +1,3 @@
+import { useEffect, useState } from 'react';
+import { loadMarketData } from '../services/marketService.js';
+export function Market(){const [data,setData]=useState({rows:[],source:'loading'}); useEffect(()=>{loadMarketData().then(setData)},[]); return <section className="screen"><div className="page-head"><div><span className="eyebrow">Rhein Main Dashboard</span><h1>Immobilienmarkt</h1></div><span className="pill">Quelle: {data.source}</span></div><div className="grid cards">{data.rows.map(r=><article className="panel" key={r.city}><h2>{r.city}</h2><p><b>Wohnen:</b> {r.residential}</p><p><b>Gewerbe:</b> {r.commercial}</p><p><b>Investment:</b> {r.investment}</p><p>{r.trend}</p></article>)}</div></section>}

@@ -1,0 +1,2 @@
+import { APP_CONFIG } from '../config/appConfig.js';
+export function Changelog(){return <section className="screen narrow"><div className="panel"><h1>Changelog</h1><h2>Version {APP_CONFIG.version}</h2><ul className="clean-list"><li>IndexedDB Storage Layer mit Backup/Recovery</li><li>PWA mit Offline Caching und Installierbarkeit</li><li>Sync Queue, Konfliktlösung und Feature Flags</li><li>Admin Import, Content Validierung und Qualitätsprüfung</li><li>Statistiken, Markt Dashboard und mobile Navigation</li></ul></div></section>}

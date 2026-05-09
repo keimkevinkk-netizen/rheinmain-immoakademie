@@ -1,0 +1,24 @@
+{
+  "name": "rheinmain-immoakademie",
+  "version": "2.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/tests/*.test.js",
+    "dev:vercel": "vercel dev",
+    "dev:netlify": "netlify dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.4",
+    "@vitejs/plugin-react": "latest",
+    "dexie": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "vite": "latest",
+    "zustand": "^5.0.13"
+  }
+}
